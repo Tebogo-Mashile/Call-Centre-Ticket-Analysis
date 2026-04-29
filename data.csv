@@ -1,0 +1,6 @@
+TicketID,Issue,Status
+1,Login problem,Open
+2,Payment failed,Closed
+3,Slow system,Open
+4,Login problem,Closed
+5,Network issue,Open
